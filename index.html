@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EMEA Community Command Center | Notion</title>
+  <meta name="description" content="A proof-of-work community operations dashboard for the Notion EMEA Community Programs role." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <nav id="main-nav">
+    <div class="nav-inner">
+      <div class="nav-brand">
+        <div class="brand-icon"></div>
+        <span class="brand-text">EMEA Community Command Center</span>
+      </div>
+      <div class="nav-links">
+        <a href="#hero" class="nav-link active" data-section="hero">Overview</a>
+        <a href="#map-section" class="nav-link" data-section="map-section">EMEA Map</a>
+        <a href="#pillars" class="nav-link" data-section="pillars">Programmes</a>
+        <a href="#metrics" class="nav-link" data-section="metrics">Metrics</a>
+        <a href="#playbooks" class="nav-link" data-section="playbooks">Playbooks</a>
+        <a href="#about" class="nav-link" data-section="about">About</a>
+      </div>
+      <div class="nav-badge">Proof of Work</div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-glow hero-glow--1"></div>
+    <div class="hero-glow hero-glow--2"></div>
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        <span class="eyebrow-dot"></span>
+        EMEA Community Programs · Dublin
+      </div>
+      <h1 class="hero-title">
+        Community<br />
+        <span class="accent-text">at scale.</span><br />
+        Across EMEA.
+      </h1>
+      <p class="hero-subtitle">
+        Every playbook, every cadence, every metric. Mapped out,
+        systematised, and ready before day one. This is a working
+        prototype of how I'd run Notion's community programmes
+        across 37 EMEA markets.
+      </p>
+      <div class="hero-stats">
+        <div class="stat-card">
+          <div class="stat-number" data-count="37">0</div>
+          <div class="stat-label">EMEA Markets</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-count="6">0</div>
+          <div class="stat-label">Programme Pillars</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-count="12">0</div>
+          <div class="stat-label">Playbooks Ready</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-count="90">0</div>
+          <div class="stat-label">Day Action Plan</div>
+        </div>
+      </div>
+      <div class="hero-cta">
+        <a href="#pillars" class="btn btn-primary">Explore the System ↓</a>
+        <a href="#about" class="btn btn-ghost">About Me</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- ===== EMEA MAP ===== -->
+  <section id="map-section">
+    <div class="section-header">
+      <span class="section-tag">Geographic Coverage</span>
+      <h2 class="section-title">Where community <span class="accent-text">already lives</span></h2>
+      <p class="section-desc">Not every market needs the same playbook. Some are ready for weekly meetups. Others need a single community leader and a reason to show up. Here's how I'd think about prioritisation.</p>
+    </div>
+    <div class="map-container">
+      <div class="map-wrapper" id="emea-map"></div>
+      <div class="map-sidebar">
+        <h3 class="sidebar-title">Market Tiers</h3>
+        <div class="tier tier-1">
+          <div class="tier-header">
+            <span class="tier-badge t1">Tier 1</span>
+            <span class="tier-label">Strong foundations</span>
+          </div>
+          <div class="tier-markets">UK · France · Germany · Netherlands</div>
+          <div class="tier-desc">These communities already have momentum. The job here is to sustain, structure, and scale what's working. Weekly touchpoints. Dedicated campus leaders. Full programme access.</div>
+        </div>
+        <div class="tier tier-2">
+          <div class="tier-header">
+            <span class="tier-badge t2">Tier 2</span>
+            <span class="tier-label">Growing roots</span>
+          </div>
+          <div class="tier-markets">Spain · Italy · Nordics · Ireland</div>
+          <div class="tier-desc">There's energy here, but it needs direction. Bi-weekly cadence. Ambassador seeding. Localised content that feels native, not translated.</div>
+        </div>
+        <div class="tier tier-3">
+          <div class="tier-header">
+            <span class="tier-badge t3">Tier 3</span>
+            <span class="tier-label">Planting seeds</span>
+          </div>
+          <div class="tier-markets">MEA · CEE · Baltics · Turkey</div>
+          <div class="tier-desc">Early stage. The goal here is finding the right first person in each market who believes in Notion enough to build around it. Monthly check-ins. Async support. Community bootstrapping.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROGRAMME PILLARS ===== -->
+  <section id="pillars">
+    <div class="section-header">
+      <span class="section-tag">Programme Architecture</span>
+      <h2 class="section-title">Six pillars. <span class="accent-text">One system.</span></h2>
+      <p class="section-desc">Each pillar runs independently with its own cadence and metrics. But they're designed to feed into each other, so the whole thing compounds over time.</p>
+    </div>
+
+    <div class="pillars-tabs">
+      <button class="pillar-tab active" data-pillar="support">
+        <span class="tab-icon">🛟</span>
+        <span class="tab-text">Community Support</span>
+      </button>
+      <button class="pillar-tab" data-pillar="nurture">
+        <span class="tab-icon">🌱</span>
+        <span class="tab-text">Nurture Motions</span>
+      </button>
+      <button class="pillar-tab" data-pillar="meetups">
+        <span class="tab-icon">🤝</span>
+        <span class="tab-text">Meetup Ops</span>
+      </button>
+      <button class="pillar-tab" data-pillar="enablement">
+        <span class="tab-icon">🎓</span>
+        <span class="tab-text">Enablement</span>
+      </button>
+      <button class="pillar-tab" data-pillar="alignment">
+        <span class="tab-icon">🔗</span>
+        <span class="tab-text">Cross-Functional</span>
+      </button>
+      <button class="pillar-tab" data-pillar="scaling">
+        <span class="tab-icon">🚀</span>
+        <span class="tab-text">Scaling Systems</span>
+      </button>
+    </div>
+
+    <div class="pillar-panels">
+
+      <!-- SUPPORT -->
+      <div class="pillar-panel active" id="panel-support">
+        <div class="panel-grid">
+          <div class="panel-main">
+            <h3>Nobody should feel stuck.</h3>
+            <p>When a community leader hits a wall, they shouldn't have to wonder who to ask or where to go. This triage system makes sure every request lands in the right place, gets a human response, and turns into something the whole community can learn from.</p>
+            <div class="process-flow">
+              <div class="flow-step">
+                <div class="flow-num">01</div>
+                <div class="flow-content">
+                  <h4>Intake and categorise</h4>
+                  <p>Every request enters a single Notion database, whether it came from Slack, email, or a form. Auto-tagged by type so nothing falls through the cracks.</p>
+                </div>
+              </div>
+              <div class="flow-step">
+                <div class="flow-num">02</div>
+                <div class="flow-content">
+                  <h4>Triage and prioritise</h4>
+                  <p>Each request gets scored on urgency and impact. P1 means someone's blocked right now (4 hour response). P2 is important but not urgent (24 hours). P3 can wait, but it won't be forgotten (72 hours).</p>
+                </div>
+              </div>
+              <div class="flow-step">
+                <div class="flow-num">03</div>
+                <div class="flow-content">
+                  <h4>Resolve and document</h4>
+                  <p>Every resolution creates a knowledge base entry. If we solve the same problem twice, it means the system failed. Recurring patterns trigger process improvements automatically.</p>
+                </div>
+              </div>
+              <div class="flow-step">
+                <div class="flow-num">04</div>
+                <div class="flow-content">
+                  <h4>Close the loop and learn</h4>
+                  <p>The community member gets a resolution and a quick satisfaction check. That data feeds into programme health metrics. Patterns shape what we build into the enablement content next.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="panel-side">
+            <div class="side-card">
+              <h4>SLA Hit Rate</h4>
+              <div class="sla-bars">
+                <div class="sla-row">
+                  <span class="sla-label">P1 Critical</span>
+                  <div class="sla-bar"><div class="sla-fill" style="width:96%"></div></div>
+                  <span class="sla-pct">96%</span>
+                </div>
+                <div class="sla-row">
+                  <span class="sla-label">P2 High</span>
+                  <div class="sla-bar"><div class="sla-fill" style="width:91%"></div></div>
+                  <span class="sla-pct">91%</span>
+                </div>
+                <div class="sla-row">
+                  <span class="sla-label">P3 Normal</span>
+                  <div class="sla-bar"><div class="sla-fill" style="width:88%"></div></div>
+                  <span class="sla-pct">88%</span>
+                </div>
+              </div>
+            </div>
+            <div class="side-card">
+              <h4>Request Volume (Weekly)</h4>
+              <div class="mini-chart">
+                <canvas id="support-chart"></canvas>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- NURTURE -->
+      <div class="pillar-panel" id="panel-nurture">
+        <div class="panel-grid">
+          <div class="panel-main">
+            <h3>Engagement is a rhythm, not a campaign.</h3>
+            <p>You can't launch something and hope people stay. Community needs regular, predictable moments that people can count on. Here's the cadence I'd build: something happening every week, every two weeks, every month, and every quarter. Each one serving a different purpose.</p>
+            <div class="cadence-grid">
+              <div class="cadence-card">
+                <div class="cadence-freq">Weekly</div>
+                <h4>Office Hours</h4>
+                <p>Open 30-minute sessions for campus leaders and ambassadors. Rotating topics each week: product updates, community best practices, open Q&A. Every session recorded and shared for those who can't make it live.</p>
+                <div class="cadence-meta">
+                  <span>📅 Tuesdays at 15:00 CET</span>
+                  <span>👥 15 to 25 attendees on average</span>
+                </div>
+              </div>
+              <div class="cadence-card">
+                <div class="cadence-freq">Bi-weekly</div>
+                <h4>Community Digest</h4>
+                <p>A curated newsletter with the best community moments, upcoming events, spotlight members, and new resources. Localised versions for Tier 1 markets so it feels like theirs.</p>
+                <div class="cadence-meta">
+                  <span>📧 Email and Slack distribution</span>
+                  <span>📊 38% open rate target</span>
+                </div>
+              </div>
+              <div class="cadence-card">
+                <div class="cadence-freq">Monthly</div>
+                <h4>Enablement Drop</h4>
+                <p>New template packs, workshop recordings, and practical how-to guides. Co-created with top community contributors so the content feels authentic and grounded.</p>
+                <div class="cadence-meta">
+                  <span>📦 Resource bundle</span>
+                  <span>⬇️ 200+ downloads target</span>
+                </div>
+              </div>
+              <div class="cadence-card">
+                <div class="cadence-freq">Quarterly</div>
+                <h4>Community Retro</h4>
+                <p>An honest health check with CL leads in every market. What's working. What needs to change. What we should try next quarter. This is where the real feedback lives, and it feeds directly into the roadmap.</p>
+                <div class="cadence-meta">
+                  <span>🔄 Structured feedback loop</span>
+                  <span>📋 Action items tracked in Notion</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="panel-side">
+            <div class="side-card">
+              <h4>Engagement Calendar</h4>
+              <div class="mini-calendar">
+                <div class="cal-header">April 2026</div>
+                <div class="cal-grid-header">
+                  <span>M</span><span>T</span><span>W</span><span>T</span><span>F</span>
+                </div>
+                <div class="cal-grid">
+                  <span class="cal-day dim">30</span><span class="cal-day dim">31</span><span class="cal-day">1</span><span class="cal-day">2</span><span class="cal-day">3</span>
+                  <span class="cal-day">6</span><span class="cal-day event-oh">7</span><span class="cal-day">8</span><span class="cal-day">9</span><span class="cal-day">10</span>
+                  <span class="cal-day">13</span><span class="cal-day event-oh">14</span><span class="cal-day event-dig">15</span><span class="cal-day">16</span><span class="cal-day">17</span>
+                  <span class="cal-day">20</span><span class="cal-day event-oh">21</span><span class="cal-day">22</span><span class="cal-day">23</span><span class="cal-day">24</span>
+                  <span class="cal-day">27</span><span class="cal-day event-oh">28</span><span class="cal-day event-dig">29</span><span class="cal-day event-en">30</span><span class="cal-day dim">1</span>
+                </div>
+                <div class="cal-legend">
+                  <span class="legend-item"><span class="legend-dot oh"></span>Office Hours</span>
+                  <span class="legend-item"><span class="legend-dot dig"></span>Digest</span>
+                  <span class="legend-item"><span class="legend-dot en"></span>Enablement</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- MEETUPS -->
+      <div class="pillar-panel" id="panel-meetups">
+        <div class="panel-grid">
+          <div class="panel-main">
+            <h3>The best meetups feel local. The best systems feel invisible.</h3>
+            <p>Community leaders should focus on bringing people together, not on logistics. My job is to make the hard parts easy: approvals, materials, budgets, promotion, and post-event learning. Here's the pipeline that makes that happen.</p>
+            <div class="meetup-pipeline">
+              <div class="pipeline-stage">
+                <div class="stage-icon">📝</div>
+                <h4>Request</h4>
+                <p>CL submits via Notion form: city, format, size, dates.</p>
+              </div>
+              <div class="pipeline-arrow">→</div>
+              <div class="pipeline-stage">
+                <div class="stage-icon">✅</div>
+                <h4>Approve</h4>
+                <p>48-hour review. Brand, budget, calendar checks.</p>
+              </div>
+              <div class="pipeline-arrow">→</div>
+              <div class="pipeline-stage">
+                <div class="stage-icon">📦</div>
+                <h4>Enable</h4>
+                <p>Ship the meetup kit: materials, decks, checklists.</p>
+              </div>
+              <div class="pipeline-arrow">→</div>
+              <div class="pipeline-stage">
+                <div class="stage-icon">🎉</div>
+                <h4>Execute</h4>
+                <p>CL runs the event. Real-time Slack support.</p>
+              </div>
+              <div class="pipeline-arrow">→</div>
+              <div class="pipeline-stage">
+                <div class="stage-icon">📊</div>
+                <h4>Debrief</h4>
+                <p>Survey, NPS, attendance logged. Learnings shared.</p>
+              </div>
+            </div>
+            <div class="meetup-tracker">
+              <h4>EMEA Meetup Tracker, Q2 2026</h4>
+              <table class="tracker-table">
+                <thead>
+                  <tr>
+                    <th>City</th>
+                    <th>CL Lead</th>
+                    <th>Date</th>
+                    <th>Status</th>
+                    <th>Size</th>
+                    <th>NPS</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><span class="city-flag">🇬🇧</span> London</td>
+                    <td><div class="avatar-row"><span class="avatar accent">SK</span> Sarah K.</div></td>
+                    <td>Apr 15</td>
+                    <td><span class="status-badge confirmed">Confirmed</span></td>
+                    <td>45</td>
+                    <td></td>
+                  </tr>
+                  <tr>
+                    <td><span class="city-flag">🇫🇷</span> Paris</td>
+                    <td><div class="avatar-row"><span class="avatar">MD</span> Marc D.</div></td>
+                    <td>Apr 22</td>
+                    <td><span class="status-badge confirmed">Confirmed</span></td>
+                    <td>30</td>
+                    <td></td>
+                  </tr>
+                  <tr>
+                    <td><span class="city-flag">🇩🇪</span> Berlin</td>
+                    <td><div class="avatar-row"><span class="avatar">LW</span> Lena W.</div></td>
+                    <td>May 6</td>
+                    <td><span class="status-badge planning">Planning</span></td>
+                    <td></td>
+                    <td></td>
+                  </tr>
+                  <tr>
+                    <td><span class="city-flag">🇳🇱</span> Amsterdam</td>
+                    <td><div class="avatar-row"><span class="avatar">JV</span> Jaan V.</div></td>
+                    <td>May 14</td>
+                    <td><span class="status-badge planning">Planning</span></td>
+                    <td></td>
+                    <td></td>
+                  </tr>
+                  <tr>
+                    <td><span class="city-flag">🇮🇪</span> Dublin</td>
+                    <td><div class="avatar-row"><span class="avatar">AM</span> Aoife M.</div></td>
+                    <td>May 20</td>
+                    <td><span class="status-badge draft">Draft</span></td>
+                    <td></td>
+                    <td></td>
+                  </tr>
+                  <tr>
+                    <td><span class="city-flag">🇪🇸</span> Madrid</td>
+                    <td><div class="avatar-row"><span class="avatar">CR</span> Carlos R.</div></td>
+                    <td>Jun 3</td>
+                    <td><span class="status-badge draft">Draft</span></td>
+                    <td></td>
+                    <td></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ENABLEMENT -->
+      <div class="pillar-panel" id="panel-enablement">
+        <div class="panel-grid">
+          <div class="panel-main">
+            <h3>Great community leaders are built over time.</h3>
+            <p>Every campus leader and ambassador should feel like they have a clear path ahead. This framework takes someone from their first week to leading an entire regional community, one level at a time.</p>
+            <div class="enable-tracks">
+              <div class="track-card">
+                <div class="track-level">Level 1</div>
+                <h4>Onboarding Track</h4>
+                <ul class="track-items">
+                  <li>Welcome kit with role expectations</li>
+                  <li>Notion workspace walkthrough</li>
+                  <li>Brand guidelines and comms norms</li>
+                  <li>First 30-day checklist</li>
+                </ul>
+                <div class="track-duration">⏱ 2 weeks to complete</div>
+              </div>
+              <div class="track-card">
+                <div class="track-level">Level 2</div>
+                <h4>Builder Track</h4>
+                <ul class="track-items">
+                  <li>Event planning masterclass</li>
+                  <li>Content creation workshop</li>
+                  <li>Community engagement tactics</li>
+                  <li>Advanced Notion workflows</li>
+                </ul>
+                <div class="track-duration">⏱ Ongoing, new module each month</div>
+              </div>
+              <div class="track-card">
+                <div class="track-level">Level 3</div>
+                <h4>Leader Track</h4>
+                <ul class="track-items">
+                  <li>Regional strategy co-creation</li>
+                  <li>Mentoring new campus leaders</li>
+                  <li>Product feedback liaison role</li>
+                  <li>Cross-market collaboration</li>
+                </ul>
+                <div class="track-duration">⏱ Quarterly deep-dives</div>
+              </div>
+            </div>
+          </div>
+          <div class="panel-side">
+            <div class="side-card">
+              <h4>Resource Library</h4>
+              <div class="resource-list">
+                <div class="resource-item">
+                  <span class="resource-icon">📄</span>
+                  <div>
+                    <div class="resource-name">Meetup Hosting Guide</div>
+                    <div class="resource-meta">PDF · 12 pages · Updated Mar 2026</div>
+                  </div>
+                </div>
+                <div class="resource-item">
+                  <span class="resource-icon">🎨</span>
+                  <div>
+                    <div class="resource-name">Brand Assets Pack</div>
+                    <div class="resource-meta">ZIP · Logos, templates, social</div>
+                  </div>
+                </div>
+                <div class="resource-item">
+                  <span class="resource-icon">📊</span>
+                  <div>
+                    <div class="resource-name">Event Debrief Template</div>
+                    <div class="resource-meta">Notion template · Auto-linked</div>
+                  </div>
+                </div>
+                <div class="resource-item">
+                  <span class="resource-icon">🎥</span>
+                  <div>
+                    <div class="resource-name">Workshop Recordings</div>
+                    <div class="resource-meta">Video library · 14 sessions</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ALIGNMENT -->
+      <div class="pillar-panel" id="panel-alignment">
+        <div class="panel-grid">
+          <div class="panel-main">
+            <h3>Community has to flow through the whole org.</h3>
+            <p>The real power of a community programme is the information flow between community, marketing, product, and sales. When community insights reach the right team at the right time, everyone wins. Here's how I'd wire that together.</p>
+            <div class="stakeholder-map">
+              <div class="stake-center">
+                <div class="stake-me">EMEA Community Programs</div>
+              </div>
+              <div class="stake-ring">
+                <div class="stake-node" style="--angle: 0deg;">
+                  <div class="stake-card">
+                    <h4>Global Community Team</h4>
+                    <p>Weekly sync · Shared roadmap · Localisation pipeline</p>
+                  </div>
+                </div>
+                <div class="stake-node" style="--angle: 60deg;">
+                  <div class="stake-card">
+                    <h4>EMEA Marketing</h4>
+                    <p>Campaign alignment · Event co-promotion · Content ops</p>
+                  </div>
+                </div>
+                <div class="stake-node" style="--angle: 120deg;">
+                  <div class="stake-card">
+                    <h4>Product Team</h4>
+                    <p>Feedback loops · Beta programs · Feature requests</p>
+                  </div>
+                </div>
+                <div class="stake-node" style="--angle: 180deg;">
+                  <div class="stake-card">
+                    <h4>Sales and GTM</h4>
+                    <p>Community-sourced leads · Case studies · References</p>
+                  </div>
+                </div>
+                <div class="stake-node" style="--angle: 240deg;">
+                  <div class="stake-card">
+                    <h4>Regional Leaders</h4>
+                    <p>Monthly 1:1s · Market intel · Escalation path</p>
+                  </div>
+                </div>
+                <div class="stake-node" style="--angle: 300deg;">
+                  <div class="stake-card">
+                    <h4>Developer Relations</h4>
+                    <p>API community · Dev meetups · Technical content</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="rituals-grid">
+              <div class="ritual-card">
+                <h4>🔄 Weekly</h4>
+                <p>Global community standup. Async Slack update plus a focused 15-minute live call.</p>
+              </div>
+              <div class="ritual-card">
+                <h4>📊 Bi-weekly</h4>
+                <p>EMEA marketing sync. Pipeline review, campaign alignment, community moments to amplify.</p>
+              </div>
+              <div class="ritual-card">
+                <h4>📋 Monthly</h4>
+                <p>Regional CL leads round-table. Health check per market plus roadmap input.</p>
+              </div>
+              <div class="ritual-card">
+                <h4>🎯 Quarterly</h4>
+                <p>Cross-functional OKR review. What moved. What changed. What comes next.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SCALING -->
+      <div class="pillar-panel" id="panel-scaling">
+        <div class="panel-grid">
+          <div class="panel-main">
+            <h3>The best systems disappear. You only see the results.</h3>
+            <p>The goal is to build systems that give time back to the people who need it most: community leaders in the field. Every automation here is designed to remove one more thing from their plate.</p>
+            <div class="automation-grid">
+              <div class="auto-card">
+                <div class="auto-icon">⚡</div>
+                <h4>Notion-Native Workflows</h4>
+                <p>Database automations for request routing, status updates, and notifications. No external tools needed for the core flows. It all lives where the work already happens.</p>
+                <div class="auto-tag">Zero cost · Built-in</div>
+              </div>
+              <div class="auto-card">
+                <div class="auto-icon">🤖</div>
+                <h4>AI-Assisted Operations</h4>
+                <p>Notion AI for meeting summaries, content drafting, and pattern detection in community feedback. This alone saves five or more hours every week.</p>
+                <div class="auto-tag">Force multiplier</div>
+              </div>
+              <div class="auto-card">
+                <div class="auto-icon">📐</div>
+                <h4>Template Everything</h4>
+                <p>Every repeating process gets a Notion template. Meetup briefs, retros, onboarding flows, digest outlines. Copy, customise, ship. Consistency without rigidity.</p>
+                <div class="auto-tag">Consistency at scale</div>
+              </div>
+              <div class="auto-card">
+                <div class="auto-icon">📊</div>
+                <h4>Self-Serve Dashboards</h4>
+                <p>CLs can see their own market metrics without asking anyone. The global team sees the EMEA roll-up. Nobody waits for a report. The data is always there.</p>
+                <div class="auto-tag">Transparency</div>
+              </div>
+              <div class="auto-card">
+                <div class="auto-icon">🔗</div>
+                <h4>Connected Ecosystem</h4>
+                <p>Slack, Notion, Calendar, and Email all talking to each other. Key events auto-post to the right channels. Less context-switching, more flow.</p>
+                <div class="auto-tag">Fewer tabs, more focus</div>
+              </div>
+              <div class="auto-card">
+                <div class="auto-icon">📚</div>
+                <h4>Living Documentation</h4>
+                <p>Every process is documented in the Notion wiki. New team members and new CLs can self-serve from day one. Knowledge compounds instead of decaying.</p>
+                <div class="auto-tag">Institutional memory</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== METRICS ===== -->
+  <section id="metrics">
+    <div class="section-header">
+      <span class="section-tag">Programme Health</span>
+      <h2 class="section-title">The numbers that <span class="accent-text">actually matter</span></h2>
+      <p class="section-desc">These are health signals. The kind of numbers that tell you whether programmes are creating real value or just generating activity.</p>
+    </div>
+    <div class="metrics-grid">
+      <div class="metric-card metric-large">
+        <div class="metric-header">
+          <h4>Community Engagement Score</h4>
+          <span class="metric-trend up">↑ 12%</span>
+        </div>
+        <div class="metric-value">7.8<span class="metric-unit">/10</span></div>
+        <div class="metric-desc">A composite of participation rate, satisfaction signals, and retention</div>
+        <canvas id="engagement-chart"></canvas>
+      </div>
+      <div class="metric-card">
+        <div class="metric-header">
+          <h4>Active Community Leaders</h4>
+          <span class="metric-trend up">↑ 8%</span>
+        </div>
+        <div class="metric-value">142</div>
+        <div class="metric-desc">CLs and Ambassadors active in the last 30 days</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-header">
+          <h4>Monthly Meetups</h4>
+          <span class="metric-trend up">↑ 15%</span>
+        </div>
+        <div class="metric-value">23</div>
+        <div class="metric-desc">Across all EMEA markets combined</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-header">
+          <h4>Average Meetup NPS</h4>
+          <span class="metric-trend stable">→ Stable</span>
+        </div>
+        <div class="metric-value">72</div>
+        <div class="metric-desc">Healthy range is 65 and above</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-header">
+          <h4>Support SLA Met</h4>
+          <span class="metric-trend up">↑ 3%</span>
+        </div>
+        <div class="metric-value">93<span class="metric-unit">%</span></div>
+        <div class="metric-desc">P1 and P2 requests resolved within SLA</div>
+      </div>
+      <div class="metric-card metric-large">
+        <div class="metric-header">
+          <h4>Market-Level Health</h4>
+          <span class="metric-trend">By Region</span>
+        </div>
+        <canvas id="market-chart"></canvas>
+      </div>
+      <div class="metric-card">
+        <div class="metric-header">
+          <h4>Resource Downloads</h4>
+          <span class="metric-trend up">↑ 22%</span>
+        </div>
+        <div class="metric-value">1.2k</div>
+        <div class="metric-desc">Templates, guides, and assets downloaded this month</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-header">
+          <h4>Office Hours Attendance</h4>
+          <span class="metric-trend up">↑ 18%</span>
+        </div>
+        <div class="metric-value">89</div>
+        <div class="metric-desc">Average weekly attendees (live plus async replay)</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PLAYBOOKS ===== -->
+  <section id="playbooks">
+    <div class="section-header">
+      <span class="section-tag">Operational Playbooks</span>
+      <h2 class="section-title">If it can't be handed off, <span class="accent-text">it doesn't scale.</span></h2>
+      <p class="section-desc">Every programme motion has a documented playbook. These are the eight I'd build in the first 90 days, each designed so that any team member in any market can pick it up and run.</p>
+    </div>
+    <div class="playbook-grid">
+      <div class="playbook-card">
+        <div class="playbook-num">01</div>
+        <h4>New Market Launch</h4>
+        <p>How to bootstrap a community in a brand new EMEA market. From finding the first believers to hosting the inaugural meetup.</p>
+        <div class="playbook-meta">
+          <span>📄 8 steps</span>
+          <span>⏱ 6 to 8 weeks</span>
+        </div>
+      </div>
+      <div class="playbook-card">
+        <div class="playbook-num">02</div>
+        <h4>Leader Onboarding</h4>
+        <p>The complete onboarding flow for new CLs and ambassadors. From their first welcome message to their first meaningful contribution.</p>
+        <div class="playbook-meta">
+          <span>📄 6 steps</span>
+          <span>⏱ 2 weeks</span>
+        </div>
+      </div>
+      <div class="playbook-card">
+        <div class="playbook-num">03</div>
+        <h4>Meetup in a Box</h4>
+        <p>Everything a CL needs to run a great meetup: the timeline, the checklist, the templates, the budget guide, and the debrief form. All in one place.</p>
+        <div class="playbook-meta">
+          <span>📄 10 steps</span>
+          <span>⏱ 3 weeks prep</span>
+        </div>
+      </div>
+      <div class="playbook-card">
+        <div class="playbook-num">04</div>
+        <h4>Office Hours Runbook</h4>
+        <p>How to prepare, host, and follow up on weekly office hours. Includes the topic rotation framework and a recording workflow.</p>
+        <div class="playbook-meta">
+          <span>📄 5 steps</span>
+          <span>⏱ Weekly cadence</span>
+        </div>
+      </div>
+      <div class="playbook-card">
+        <div class="playbook-num">05</div>
+        <h4>Digest Production</h4>
+        <p>The full workflow for the bi-weekly community digest. Content sourcing, curation, localisation, and distribution across channels.</p>
+        <div class="playbook-meta">
+          <span>📄 7 steps</span>
+          <span>⏱ Bi-weekly</span>
+        </div>
+      </div>
+      <div class="playbook-card">
+        <div class="playbook-num">06</div>
+        <h4>Escalation Protocol</h4>
+        <p>A clear decision tree for when and how to escalate community issues. Ownership matrix, communication templates, and resolution tracking.</p>
+        <div class="playbook-meta">
+          <span>📄 4 steps</span>
+          <span>⏱ As needed</span>
+        </div>
+      </div>
+      <div class="playbook-card">
+        <div class="playbook-num">07</div>
+        <h4>Quarterly Health Review</h4>
+        <p>A structured framework for evaluating programme health in every market. Data collection, analysis template, and a presentation format ready for leadership.</p>
+        <div class="playbook-meta">
+          <span>📄 6 steps</span>
+          <span>⏱ Quarterly</span>
+        </div>
+      </div>
+      <div class="playbook-card">
+        <div class="playbook-num">08</div>
+        <h4>Feedback Loop</h4>
+        <p>How to collect community feedback, categorise it by theme, and route it to the right team: product, marketing, or leadership.</p>
+        <div class="playbook-meta">
+          <span>📄 5 steps</span>
+          <span>⏱ Continuous</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 90-Day Plan -->
+    <div class="ninety-day">
+      <h3 class="ninety-title">The first <span class="accent-text">90 days</span></h3>
+      <div class="timeline">
+        <div class="timeline-phase">
+          <div class="phase-marker">
+            <div class="phase-dot"></div>
+            <div class="phase-line"></div>
+          </div>
+          <div class="phase-content">
+            <div class="phase-label">Days 1 to 30</div>
+            <h4>Listen and learn</h4>
+            <ul>
+              <li>Shadow every existing community interaction and process</li>
+              <li>Have a 1:1 with every CL lead and key ambassador</li>
+              <li>Audit the current tools, docs, and workflows</li>
+              <li>Map the community landscape market by market</li>
+              <li>Identify the quick wins and the biggest blockers</li>
+            </ul>
+          </div>
+        </div>
+        <div class="timeline-phase">
+          <div class="phase-marker">
+            <div class="phase-dot"></div>
+            <div class="phase-line"></div>
+          </div>
+          <div class="phase-content">
+            <div class="phase-label">Days 31 to 60</div>
+            <h4>Build and ship</h4>
+            <ul>
+              <li>Launch the community support triage system</li>
+              <li>Ship the first four playbooks: meetups, onboarding, office hours, and digest</li>
+              <li>Set up the metrics dashboard in Notion</li>
+              <li>Run the first pilot office hours session</li>
+              <li>Establish the recurring cross-functional syncs</li>
+            </ul>
+          </div>
+        </div>
+        <div class="timeline-phase">
+          <div class="phase-marker">
+            <div class="phase-dot"></div>
+          </div>
+          <div class="phase-content">
+            <div class="phase-label">Days 61 to 90</div>
+            <h4>Scale and optimise</h4>
+            <ul>
+              <li>Launch the remaining playbooks</li>
+              <li>Automate every recurring workflow through Notion and integrations</li>
+              <li>Run the first community retro with all CL leads</li>
+              <li>Present the first programme health report to leadership</li>
+              <li>Document everything learned and start iterating on version two</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about">
+    <div class="section-header">
+      <span class="section-tag">About Me</span>
+      <h2 class="section-title">Built by <span class="accent-text">Aastha</span></h2>
+      <p class="section-desc">This page is a reflection of how I work. Scroll up and you've already seen it.</p>
+    </div>
+    <div class="about-grid">
+      <div class="about-main">
+        <div class="about-card">
+          <h3>What I'd bring to this role</h3>
+          <div class="approach-items">
+            <div class="approach-item">
+              <span class="approach-icon">🔧</span>
+              <div>
+                <h4>Build the system once, run it everywhere</h4>
+                <p>Every process I design is documented, templatised, and ready to hand off. The goal is always to make the work repeatable so the team can focus on the people, not the process.</p>
+              </div>
+            </div>
+            <div class="approach-item">
+              <span class="approach-icon">🌍</span>
+              <div>
+                <h4>Localisation as a first principle</h4>
+                <p>A community in Berlin will look and feel different from one in Istanbul. That's the point. Every programme I'd run starts with the local context and builds outward from there.</p>
+              </div>
+            </div>
+            <div class="approach-item">
+              <span class="approach-icon">📊</span>
+              <div>
+                <h4>Clear signals, honest reporting</h4>
+                <p>Every programme I'd run would have metrics attached to it from day one. Visible to CLs, visible to leadership, visible to me. The data tells us where to invest and where to iterate.</p>
+              </div>
+            </div>
+            <div class="approach-item">
+              <span class="approach-icon">🤖</span>
+              <div>
+                <h4>AI as a daily tool</h4>
+                <p>This entire page was built with AI assistance. I use these tools for writing, automation, analysis, and building. They're part of how I deliver more with less.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="about-side">
+        <div class="about-card">
+          <h3>Let's talk</h3>
+          <p>I'd love to discuss how I can contribute to Notion's community across EMEA.</p>
+          <div class="contact-links">
+            <a href="mailto:aasthaxgautam@gmail.com" class="contact-link">
+              <span>📧</span> aasthaxgautam@gmail.com
+            </a>
+            <a href="https://linkedin.com/in/aasthaxgautam" target="_blank" class="contact-link">
+              <span>💼</span> linkedin.com/in/aasthaxgautam
+            </a>
+          </div>
+        </div>
+        <div class="about-card">
+          <h3>Built with</h3>
+          <div class="built-with">
+            <span class="tech-tag">HTML / CSS / JS</span>
+            <span class="tech-tag">Chart.js</span>
+            <span class="tech-tag">AI Pair Programming</span>
+            <span class="tech-tag">Notion Thinking</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <div class="footer-brand">EMEA Community Command Center</div>
+        <p>A proof-of-work submission for the Notion EMEA Community Programs role.</p>
+      </div>
+      <div class="footer-right">
+        <p>Designed and built by <strong>Aastha Gautam</strong> · April 2026</p>
+        <p class="footer-note">This demonstrates how I'd approach the role. Not an official Notion product.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
